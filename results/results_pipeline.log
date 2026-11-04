@@ -1,0 +1,22 @@
+workloads built 15.1 {'Cora': None, 'Photo': None, 'ddi': 4.0, 'collab': 1.0, 'ppa': 1.0, 'proteins': 0.3, 'arxiv': 1.0, 'products': 1.0}
+training predictor ...
+predictor {'LR': 0.5952301621437073, 'DT': 0.16739885264571364, 'SVR': 0.06827576645469938, 'GBR': 0.2829434902566844, 'MLP': 0.04515790939331055} {2: 0.5951047539710999, 3: 0.04515790939331055, 4: 0.04201428219676018, 5: 0.04324040189385414} {16: 0.07209402322769165, 64: 0.04796331748366356, 256: 0.04515790939331055, 1024: 0.04358167201280594}
+unseen accuracy {'Cora': 96.52162821773153, 'Photo': 95.77765211039583, 'ddi': 96.30442978148373, 'collab': 99.09999215891348, 'ppa': 98.74468657751366, 'proteins': 97.1052966357023, 'arxiv': 99.02923613891981, 'products': 98.64890149856201}
+Cora {'serial': 1.0, 'pp': 7.2, 'regraphx': 1206.1, 'slim': 963.7, 'gopim_vanilla': 1281.1, 'gopim': 1515.7} gopim/slim 1.57
+Photo {'serial': 1.0, 'pp': 6.5, 'regraphx': 872.9, 'slim': 341.6, 'gopim_vanilla': 1195.0, 'gopim': 1351.9} gopim/slim 3.96
+ddi {'serial': 1.0, 'pp': 4.0, 'regraphx': 1092.4, 'slim': 1313.0, 'gopim_vanilla': 1471.4, 'gopim': 1717.3} gopim/slim 1.31
+collab {'serial': 1.0, 'pp': 7.6, 'regraphx': 22.7, 'slim': 25.1, 'gopim_vanilla': 37.9, 'gopim': 40.6} gopim/slim 1.61
+ppa {'serial': 1.0, 'pp': 6.2, 'regraphx': 6.2, 'slim': 12.6, 'gopim_vanilla': 12.5, 'gopim': 12.8} gopim/slim 1.01
+proteins {'serial': 1.0, 'pp': 6.0, 'regraphx': 47.4, 'slim': 42.0, 'gopim_vanilla': 70.9, 'gopim': 72.5} gopim/slim 1.73
+arxiv {'serial': 1.0, 'pp': 7.0, 'regraphx': 47.7, 'slim': 29.2, 'gopim_vanilla': 74.8, 'gopim': 82.3} gopim/slim 2.81
+products {'serial': 1.0, 'pp': 6.4, 'regraphx': 51.0, 'slim': 26.0, 'gopim_vanilla': 76.5, 'gopim': 78.4} gopim/slim 3.02
+sensitivity done 2114
+Cora EDP gain aware_edp vs paper alloc: 1.8 time x 2.19 energy x 0.25
+Photo EDP gain aware_edp vs paper alloc: 1.16 time x 0.89 energy x 0.97
+ddi EDP gain aware_edp vs paper alloc: 1.02 time x 0.99 energy x 1.0
+collab EDP gain aware_edp vs paper alloc: 1.2 time x 1.0 energy x 0.83
+ppa EDP gain aware_edp vs paper alloc: 1.21 time x 1.0 energy x 0.82
+proteins EDP gain aware_edp vs paper alloc: 1.05 time x 1.0 energy x 0.95
+arxiv EDP gain aware_edp vs paper alloc: 1.0 time x 1.0 energy x 1.0
+products EDP gain aware_edp vs paper alloc: 1.02 time x 1.0 energy x 0.98
+done 2147 s

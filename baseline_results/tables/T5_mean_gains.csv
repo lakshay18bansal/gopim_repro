@@ -1,0 +1,5 @@
+Comparison,Paper: mean (range),Ours: mean (range)
+GoPIM vs SlimGNN-like,2.1 (1.4--2.9),2.13 (1.01--3.96)
+GoPIM vs ReGraphX,2.4 (1.7--2.9),1.62 (1.26--2.04)
+GoPIM vs GoPIM-Vanilla,1.5 (1.1--2.0),1.09 (1.02--1.18)
+Energy saving vs Serial (5 OGB graphs),4.0,5.35

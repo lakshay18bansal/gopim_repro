@@ -1,0 +1,21 @@
+396 jobs
+0 {'graph': 'Cora', 'mode': 'full', 'theta': 1.0, 'seed': 5, 'val': 0.8100000023841858, 'test': 0.8100000023841858, 'write_frac': 1.0}
+20 {'graph': 'Cora', 'mode': 'degree', 'theta': 0.3, 'seed': 4, 'val': 0.7599999904632568, 'test': 0.7710000276565552, 'write_frac': 0.3348596750369276}
+40 {'graph': 'Cora', 'mode': 'degree', 'theta': 0.8, 'seed': 1, 'val': 0.8019999861717224, 'test': 0.8109999895095825, 'write_frac': 0.8098596750369276}
+60 {'graph': 'Cora', 'mode': 'random', 'theta': 0.3, 'seed': 1, 'val': 0.7820000052452087, 'test': 0.8090000152587891, 'write_frac': 0.3348596750369276}
+80 {'graph': 'Cora', 'mode': 'random', 'theta': 0.6, 'seed': 1, 'val': 0.777999997138977, 'test': 0.7919999957084656, 'write_frac': 0.6200701624815362}
+100 {'graph': 'Cora', 'mode': 'random', 'theta': 0.9, 'seed': 1, 'val': 0.8019999861717224, 'test': 0.8119999766349792, 'write_frac': 0.9049298375184638}
+120 {'graph': 'Cora', 'mode': 'drift', 'theta': 0.5, 'seed': 0, 'val': 0.7940000295639038, 'test': 0.800000011920929, 'write_frac': 0.5327178729689808}
+140 {'graph': 'Cora', 'mode': 'drift', 'theta': 0.8, 'seed': 3, 'val': 0.7960000038146973, 'test': 0.8100000023841858, 'write_frac': 0.8344165435745938}
+160 {'graph': 'Cora', 'mode': 'driftdeg', 'theta': 0.3, 'seed': 5, 'val': 0.7940000295639038, 'test': 0.8130000233650208, 'write_frac': 0.351698670605613}
+180 {'graph': 'Cora', 'mode': 'driftdeg', 'theta': 0.7, 'seed': 1, 'val': 0.8059999942779541, 'test': 0.8069999814033508, 'write_frac': 0.7288220088626293}
+200 {'graph': 'Photo', 'mode': 'full', 'theta': 1.0, 'seed': 2, 'val': 0.9208333492279053, 'test': 0.9004138112068176, 'write_frac': 1.0}
+220 {'graph': 'Photo', 'mode': 'degree', 'theta': 0.4, 'seed': 0, 'val': 0.862500011920929, 'test': 0.8411034345626831, 'write_frac': 0.43}
+240 {'graph': 'Photo', 'mode': 'degree', 'theta': 0.8, 'seed': 0, 'val': 0.9208333492279053, 'test': 0.9044138193130493, 'write_frac': 0.81}
+260 {'graph': 'Photo', 'mode': 'random', 'theta': 0.3, 'seed': 3, 'val': 0.7833333611488342, 'test': 0.7728275656700134, 'write_frac': 0.335}
+280 {'graph': 'Photo', 'mode': 'random', 'theta': 0.7, 'seed': 1, 'val': 0.8666666746139526, 'test': 0.8180689811706543, 'write_frac': 0.715}
+300 {'graph': 'Photo', 'mode': 'random', 'theta': 0.9, 'seed': 5, 'val': 0.9083333611488342, 'test': 0.8931034207344055, 'write_frac': 0.905}
+320 {'graph': 'Photo', 'mode': 'drift', 'theta': 0.5, 'seed': 4, 'val': 0.7958333492279053, 'test': 0.7627586126327515, 'write_frac': 0.5268627450980392}
+340 {'graph': 'Photo', 'mode': 'drift', 'theta': 0.9, 'seed': 2, 'val': 0.9125000238418579, 'test': 0.8962758779525757, 'write_frac': 0.9143137254901961}
+360 {'graph': 'Photo', 'mode': 'driftdeg', 'theta': 0.3, 'seed': 5, 'val': 0.8500000238418579, 'test': 0.8426206707954407, 'write_frac': 0.3480392156862745}
+380 {'graph': 'Photo', 'mode': 'driftdeg', 'theta': 0.7, 'seed': 3, 'val': 0.9083333611488342, 'test': 0.8939310312271118, 'write_frac': 0.7205882352941176}

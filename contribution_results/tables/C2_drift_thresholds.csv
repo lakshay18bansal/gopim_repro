@@ -1,0 +1,9 @@
+Graph,Policy,$\theta$ chosen by,$\theta$,Test acc.,vs full,Rows written
+Cora,degree (paper),paper's rule,0.8,80.92 $\pm$ 0.58,-0.22,81\%
+Cora,degree (paper),val.-benchmarked,0.7,80.83 $\pm$ 0.57,-0.30,72\%
+Cora,drift $\times$ degree (ours),paper's rule,0.8,81.85 $\pm$ 0.77,+0.72,83\%
+Cora,drift $\times$ degree (ours),val.-benchmarked,0.2,80.58 $\pm$ 1.20,-0.55,25\%
+Photo,degree (paper),paper's rule,0.5,86.87 $\pm$ 1.35,-1.94,52\%
+Photo,degree (paper),val.-benchmarked,0.6,88.98 $\pm$ 1.16,+0.17,62\%
+Photo,drift $\times$ degree (ours),paper's rule,0.5,88.77 $\pm$ 1.26,-0.04,53\%
+Photo,drift $\times$ degree (ours),val.-benchmarked,0.5,88.77 $\pm$ 1.26,-0.04,53\%
